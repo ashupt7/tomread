@@ -1,0 +1,8 @@
+[package]
+name = "tomread"
+version = "0.1.0"
+edition = "2021"
+authors = ["Ryan Lim"]
+description = "Read dotted keys from TOML files and report their types"
+
+[dependencies]
